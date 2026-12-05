@@ -1,7 +1,7 @@
 {
   "cleanUrls": true,
   "rewrites": [
-    { "source": "/:slug", "destination": "/index.html" }
+    { "source": "/:slug", "destination": "/" }
   ],
   "headers": [
     { "source": "/links", "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }] }
