@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guest Links · Markha Invitation</title><meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500&family=Jost:wght@400;500;600&display=swap">
+<style>
+body{margin:0;font-family:Jost,"Segoe UI",sans-serif;background:#F2EEE2;color:#2C2826}
+main{max-width:720px;margin:0 auto;padding:28px 16px 48px}
+h1{font-family:"Bodoni Moda",Georgia,serif;font-weight:500;color:#6E0B14;margin:0 0 4px;font-size:30px}
+p.sub{margin:0 0 18px;color:#6A5F58;font-size:14px}
+table{width:100%;border-collapse:collapse;font-size:14px;background:#FBF9F3}
+th{text-align:left;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#fff;background:#6E0B14;padding:8px}
+td{padding:9px 8px;border-bottom:1px dotted #CDBFA6;vertical-align:middle}
+td.n{text-align:center;font-weight:600;color:#A8141C}
+a{color:#17322A;overflow-wrap:anywhere}
+button{font:inherit;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;border:1px solid #6E0B14;color:#6E0B14;background:#fff;border-radius:3px;padding:6px 10px;cursor:pointer;white-space:nowrap}
+button.ok{background:#17322A;border-color:#17322A;color:#fff}
+.tot{margin-top:12px;font-weight:600;color:#6E0B14}
+@media (max-width:560px){td.url{display:none}}
+</style></head><body><main>
+<h1>Guest invitation links</h1>
+<p class="sub">Host only. Send each guest their own link: it greets them by name and shows their reserved seats.</p>
+<table><thead><tr><th>Guest</th><th>Seats</th><th class="url">Link</th><th></th></tr></thead><tbody id="rows"></tbody></table>
+<p class="tot" id="tot"></p>
+</main>
+<script>
+const GUESTS = {
+    "cha-cha":  { name: "Cha Cha Babagay", plus: ["Nikki Remo"] },
+    "wilmer":   { name: "Wilmer Medina",   plus: ["Helena Medina"] },
+    "dexter":   { name: "Dexter Castro",   plus: [] },
+    "lably":    { name: "Lably",           plus: [] },
+    "nora":     { name: "Nora De Leon",    plus: ["Noreene De Leon"] },
+    "missy":    { name: "Missy",           plus: ["Manuel Pacana"] },
+    "jasmin":   { name: "Jasmin",          plus: [] },
+    "kaye":     { name: "Kaye",            plus: ["Dave Gozon"] },
+    "shalee":   { name: "Shalee Abrantes", plus: [] },
+    "isabel":   { name: "Isabel Baretto",  plus: ["Jerald Baretto"] },
+    "leny":     { name: "Leny Balayo",     plus: [] },
+    "sony":     { name: "Sony",            plus: [] },
+    "osang":    { name: "Osang",           plus: [] }
+  };
+const rows=document.getElementById("rows");let total=0;
+for(const [slug,g] of Object.entries(GUESTS)){
+  const url=location.origin+"/"+slug, seats=1+g.plus.length; total+=seats;
+  const tr=document.createElement("tr");
+  const who=document.createElement("td"); who.textContent=g.name+(g.plus.length?" + "+g.plus.join(", "):"");
+  const n=document.createElement("td"); n.className="n"; n.textContent=seats;
+  const u=document.createElement("td"); u.className="url"; const a=document.createElement("a"); a.href=url; a.textContent=url.replace(/^https?:\/\//,""); a.target="_blank"; u.append(a);
+  const c=document.createElement("td"); const b=document.createElement("button"); b.type="button"; b.textContent="Copy link";
+  b.onclick=async()=>{try{await navigator.clipboard.writeText(url);b.textContent="Copied";b.classList.add("ok");setTimeout(()=>{b.textContent="Copy link";b.classList.remove("ok")},1600)}catch(_){prompt("Copy this link:",url)}};
+  c.append(b); tr.append(who,n,u,c); rows.append(tr);
+}
+document.getElementById("tot").textContent=Object.keys(GUESTS).length+" invitations · "+total+" seats reserved";
+</script></body></html>

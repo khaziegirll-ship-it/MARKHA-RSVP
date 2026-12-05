@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>You're Invited · Markha & DRA AUDS Christmas Party</title>
+<meta name="description" content="Markha &amp; DRA AUDS Christmas Party · December 20, 2026 · 7:00–9:30 PM · Wheatberry Bakery &amp; Cafe, Tomas Morato, Quezon City">
+<meta property="og:type" content="website">
+<meta property="og:title" content="You're invited! Markha &amp; DRA AUDS Christmas Party">
+<meta property="og:description" content="December 20, 2026 · 7:00–9:30 PM · Wheatberry Bakery &amp; Cafe, Tomas Morato. Open your invitation to see your reserved seats.">
+<meta property="og:image" content="https://markha-invitation.vercel.app/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#6E0B14">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='46' fill='%236E0B14'/%3E%3Ctext x='50' y='68' font-size='54' text-anchor='middle' fill='%23F2EEE2' font-family='Georgia'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500;6..96,600&family=Jost:wght@400;500;600&family=Pinyon+Script&display=swap">
+<style>
+:root {
+  --cream: #F2EEE2; --cream-deep: #E6DFCC; --paper: #FBF9F3;
+  --ink: #2C2826; --ink-soft: #6A5F58;
+  --burgundy: #6E0B14; --red: #A8141C; --forest: #17322A; --gold: #B8913F; --rule: #CDBFA6;
+  --script: "Pinyon Script", "Snell Roundhand", cursive;
+  --display: "Bodoni Moda", Didot, Georgia, serif;
+  --body: "Jost", "Avenir Next", "Segoe UI", sans-serif;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0; color: var(--ink); font-family: var(--body); font-size: 16px; line-height: 1.55;
+  background-color: var(--burgundy);
+  background-image:
+    repeating-linear-gradient(90deg, rgba(23,50,42,.55) 0 38px, transparent 38px 76px, rgba(23,50,42,.35) 76px 84px, transparent 84px 152px),
+    repeating-linear-gradient(0deg, rgba(23,50,42,.55) 0 38px, transparent 38px 76px, rgba(23,50,42,.35) 76px 84px, transparent 84px 152px),
+    repeating-linear-gradient(90deg, transparent 0 112px, rgba(184,145,63,.55) 112px 114px, transparent 114px 152px),
+    repeating-linear-gradient(0deg, transparent 0 112px, rgba(184,145,63,.55) 112px 114px, transparent 114px 152px);
+}
+.wrap {
+  max-width: 560px; margin: 0 auto; display: grid; gap: 22px;
+  padding: calc(28px + env(safe-area-inset-top, 0px)) max(16px, env(safe-area-inset-right, 0px)) calc(48px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px));
+}
+.kicker { margin: 0; text-align: center; color: var(--cream); font-family: var(--script); font-size: clamp(44px, 12vw, 64px); line-height: 1.05; text-shadow: 0 2px 12px rgba(0,0,0,.35); }
+.art { display: block; width: 100%; height: auto; border-radius: 6px; box-shadow: 0 2px 0 rgba(0,0,0,.25), 0 24px 60px rgba(0,0,0,.45); background: var(--cream-deep); }
+
+.seat-card {
+  background: var(--cream); border-radius: 6px; padding: 30px clamp(18px, 6vw, 40px) 28px;
+  outline: 1px solid var(--burgundy); outline-offset: -9px;
+  box-shadow: 0 24px 60px rgba(0,0,0,.4);
+  text-align: center; display: grid; gap: 10px; justify-items: center;
+}
+.hi { margin: 0; font-family: var(--script); font-size: clamp(40px, 11vw, 56px); line-height: 1.05; color: var(--red); text-wrap: balance; overflow-wrap: anywhere; }
+.hi .nm { color: var(--forest); }
+.reserved { margin: 0; font-family: var(--display); font-weight: 500; font-size: clamp(22px, 6vw, 28px); line-height: 1.25; color: var(--ink); text-wrap: balance; }
+.count { display: inline-grid; place-items: center; min-width: 1.7em; padding: 0 .25em; margin: 0 .1em; color: var(--cream); background: var(--burgundy); border-radius: 4px; font-weight: 600; }
+.seats { list-style: none; margin: 8px 0 0; padding: 0; width: 100%; max-width: 360px; display: grid; gap: 8px; }
+.seats li { display: flex; align-items: center; gap: 12px; padding: 10px 14px; background: var(--paper); border: 1px solid var(--rule); border-radius: 4px; text-align: left; }
+.seats .no { flex: none; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; background: var(--forest); color: var(--cream); font-size: 13px; font-weight: 600; }
+.seats .who { font-weight: 500; overflow-wrap: anywhere; }
+.seats .tag { margin-left: auto; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-soft); white-space: nowrap; }
+.see { margin: 6px 0 0; font-family: var(--script); font-size: 38px; line-height: 1; color: var(--red); }
+.note { margin: 2px 0 0; font-size: 13px; color: var(--ink-soft); max-width: 34ch; }
+.generic .reserved { font-size: 20px; }
+
+.facts { display: grid; grid-template-columns: 1fr; gap: 0; width: 100%; max-width: 360px; margin-top: 6px; border-top: 1px dotted var(--ink); border-bottom: 1px dotted var(--ink); }
+.facts div { padding: 8px 0; font-size: 15px; }
+.facts div + div { border-top: 1px dotted var(--rule); }
+.facts b { display: block; font-size: 11px; letter-spacing: .18em; text-transform: uppercase; color: var(--ink-soft); font-weight: 500; }
+.map { display: inline-block; margin-top: 6px; color: var(--cream); background: var(--red); text-decoration: none; font-weight: 600; font-size: 13px; letter-spacing: .16em; text-transform: uppercase; padding: 12px 22px; border-radius: 3px; }
+.map:hover { background: var(--burgundy); }
+.map:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+.foot { margin: 0; text-align: center; color: var(--cream); font-size: 12px; letter-spacing: .16em; text-transform: uppercase; opacity: .85; }
+@media (prefers-reduced-motion: no-preference) {
+  .seat-card { animation: rise .6s ease-out both; }
+  @keyframes rise { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <p class="kicker">You are invited!</p>
+  <img class="art" src="invite.jpg" width="1240" height="1748" alt="You're invited to Markha &amp; DRA AUDS Christmas Party, December 20 at 7:00 pm.">
+
+  <section class="seat-card" id="card" aria-live="polite"></section>
+
+  <img class="art" src="details.jpg" width="1240" height="1748" loading="lazy" alt="December 20, 2026, 7:00 to 9:30 PM at Wheatberry Bakery &amp; Cafe (Functional Hall), 84 Scout Castor Corner, Tomas Morato, Quezon City 1103. Attire: smart casual in navy, green, red or cream.">
+
+  <p class="foot">Markha &amp; DRA AUDS Christmas Party · 2026</p>
+</main>
+
+<script>
+(function () {
+  // Guest list: each guest's link is markha-invitation.vercel.app/<slug>
+  const GUESTS = {
+    "cha-cha":  { name: "Cha Cha Babagay", plus: ["Nikki Remo"] },
+    "wilmer":   { name: "Wilmer Medina",   plus: ["Helena Medina"] },
+    "dexter":   { name: "Dexter Castro",   plus: [] },
+    "lably":    { name: "Lably",           plus: [] },
+    "nora":     { name: "Nora De Leon",    plus: ["Noreene De Leon"] },
+    "missy":    { name: "Missy",           plus: ["Manuel Pacana"] },
+    "jasmin":   { name: "Jasmin",          plus: [] },
+    "kaye":     { name: "Kaye",            plus: ["Dave Gozon"] },
+    "shalee":   { name: "Shalee Abrantes", plus: [] },
+    "isabel":   { name: "Isabel Baretto",  plus: ["Jerald Baretto"] },
+    "leny":     { name: "Leny Balayo",     plus: [] },
+    "sony":     { name: "Sony",            plus: [] },
+    "osang":    { name: "Osang",           plus: [] }
+  };
+
+  const card = document.getElementById("card");
+  const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
+
+  function facts() {
+    const f = el("div", "facts");
+    [["When", "Sunday, December 20, 2026 · 7:00–9:30 PM"],
+     ["Where", "Wheatberry Bakery & Cafe (Functional Hall), 84 Scout Castor cor. Tomas Morato, Quezon City"],
+     ["Attire", "Smart casual · navy, green, red or cream"]].forEach(([k, v]) => {
+      const d = el("div"); d.append(el("b", null, k), document.createTextNode(v)); f.append(d);
+    });
+    const a = el("a", "map", "Open in Google Maps");
+    a.href = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent("Wheatberry Bakery & Cafe, 84 Scout Castor, Tomas Morato, Quezon City");
+    a.target = "_blank"; a.rel = "noopener";
+    return [f, a];
+  }
+
+  const slug = decodeURIComponent(location.pathname.replace(/^\/+|\/+$/g, "")).toLowerCase();
+  const g = GUESTS[slug] || GUESTS[new URLSearchParams(location.search).get("g") || ""];
+
+  if (g) {
+    const seats = 1 + g.plus.length;
+    document.title = "Hi " + g.name + "! · Markha & DRA AUDS Christmas Party";
+    const hi = el("h1", "hi"); hi.append("Hi, ", el("span", "nm", g.name), "!");
+    const res = el("p", "reserved"); res.append("We reserved ", el("span", "count", String(seats)), seats === 1 ? " seat for you!" : " seats for you!");
+    const list = el("ul", "seats");
+    [g.name].concat(g.plus).forEach((n, i) => {
+      const li = el("li"); li.append(el("span", "no", String(i + 1)), el("span", "who", n), el("span", "tag", i === 0 ? "You" : "Your +1")); list.append(li);
+    });
+    const note = el("p", "note", seats === 1
+      ? "This invitation is for you only. Thank you for understanding!"
+      : "Your seats are for the names above only. Thank you for understanding!");
+    card.append(hi, res, list, el("p", "see", "See you!"), note, ...facts());
+  } else {
+    card.classList.add("generic");
+    card.append(el("h1", "hi", "Merry Christmas!"), el("p", "reserved", "Please open the personal invitation link we sent you to see your reserved seats."), el("p", "see", "See you!"), ...facts());
+  }
+})();
+</script>
+</body>
+</html>
